@@ -1,0 +1,22 @@
+CREATE SEQUENCE hibernate_sequence START 1 INCREMENT 1;
+
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Apple');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Banana');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Cherry');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Orange');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Pear');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Strawberry');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Blueberry');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Raspberry');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Grape');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Kiwi');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Mango');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Pineapple');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Watermelon');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Cantaloupe');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Honeydew');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Peach');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Plum');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Nectarine');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Apricot');
+INSERT INTO fruit(id, name) VALUES (nextval('hibernate_sequence'), 'Pomegranate');
